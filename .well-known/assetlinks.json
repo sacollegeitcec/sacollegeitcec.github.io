@@ -1,8 +1,8 @@
 [{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "com.yourpackage.name",
-    "sha256_cert_fingerprints": ["XX:XX:XX:XX:..."]
-  }
-}]
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.sacollegeitcec.twa",
+        "sha256_cert_fingerprints": ["A8:C1:AE:68:0B:BA:FE:E1:0B:C3:D3:5B:0F:C1:72:AF:4B:EC:7B:BA:39:9C:55:6B:03:0C:08:07:47:83:60:BC"]
+      }
+    }]
