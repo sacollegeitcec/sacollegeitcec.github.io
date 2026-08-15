@@ -3,6 +3,6 @@
       "target": {
         "namespace": "android_app",
         "package_name": "io.github.sacollegeitcec.twa",
-        "sha256_cert_fingerprints": ["A8:C1:AE:68:0B:BA:FE:E1:0B:C3:D3:5B:0F:C1:72:AF:4B:EC:7B:BA:39:9C:55:6B:03:0C:08:07:47:83:60:BC"]
+        "sha256_cert_fingerprints": ["FA:73:51:CA:97:DE:49:FD:6C:44:2F:6F:8F:31:FF:18:FF:8C:FB:8F:CC:C1:B4:A8:63:A4:F7:83:34:AA:C9:63"]
       }
     }]
